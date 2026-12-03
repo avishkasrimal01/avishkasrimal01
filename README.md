@@ -1,7 +1,7 @@
 ![MasterHead](https://i.redd.it/n8agw6z2smyb1.gif)
 
 <h1 align="center">Hi 👋, I'm Avishka Srimal</h1>
-<h3 align="center">Undergraduate at University of Bedfordshire UK</h3>
+<h3 align="center">Graduate of the University of Bedfordshire, UK</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=avishkasrimal01&label=Profile%20views&color=0e75b6&style=flat" alt="avishkasrimal01" /> </p>
 
@@ -13,7 +13,7 @@
 
 - 💬 Ask me about **Arduino and AI Robotics**
 
-- 📫 How to reach me **avishka@lakdew.lk**
+- 📫 How to reach me **asrimal76@gmail.com**
 
 - 🔗 Check my <a href="https://avishkasrimal01.github.io/My-Portfolio/">Portfolio</a>
 
