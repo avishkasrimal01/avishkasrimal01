@@ -9,7 +9,7 @@
 
 <picture> <img align="right" src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif?raw=true" width = 220px></picture>
 
-- 🌱 I’m currently learning **Computer Science and Software Engineering**
+- 🌱 I’m currently learning **emerging technologies and exploring new possibilities in the digital world.**
 
 - 💬 Ask me about **Arduino and AI Robotics**
 
